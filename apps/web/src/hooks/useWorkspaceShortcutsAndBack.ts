@@ -351,7 +351,12 @@ export function useWorkspaceShortcutsAndBack({
       return true;
     }
 
-    if (rightView === "assets" || rightView === "plugin-panel") {
+    if (rightView === "assets") {
+      handleCloseAssets();
+      return true;
+    }
+
+    if (rightView === "workbench") {
       handleCloseAssets();
       return true;
     }
